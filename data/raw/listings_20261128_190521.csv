@@ -1,0 +1,143 @@
+record_id,seller_id,seller_name,buyer_id,property_type,neighborhood,city,state,latitude,longitude,area_m2,bedrooms,bathrooms,parking_spots,year_built,furnished,condo_fee,price,sale_date,buyer_notes
+d9cac236-42af-4492-ab40-d98008e7c94c,S-001,Carlos Mendes,B-BDD07595,penthouse,Água Funda,São Paulo,SP,-23.628386,-46.611982,136.3,3,4,1,1989,False,1161.79,1298542.21,2023-10-02,Asked about pet policy in the building.
+c27af5e1-84cd-4b42-a1aa-ce8806d6a1f7,S-014,Vanessa Teixeira,,studio,Cidade Dutra,São Paulo,São Paulo,-23.708518,-46.664619,49.9,0,1,2,1987,False,606.65,133267.88,,
+c27053cd-c998-495e-a045-d3cf925c9637,S-018,Renata Freitas,B-6D50F819,house,Cursino,São Paulo,sp,-23.611665,-46.612555,106.2,4,3,3,1975,False,0.0,1171271.97,2023-12-17,Asked about pet policy in the building.
+4578d868-f35d-4dfd-9723-18abe22363b7,S-012,Larissa Santos,B-707F8936,penthouse,Capão Redondo,São Paulo,sp,-23.662681,-46.774687,240.5,3,4,0,1991,False,2354.16,1410427.62,2024-05-07,Requested details on condo fees.
+08de645d-cb9d-4ae0-88cb-97526bf2cb17,S-012,Larissa Santos,,studio,Consolação,São Paulo,São Paulo,-23.547232,-46.658038,31.0,0,1,0,2013,True,2413.06,471524.37,,
+aded08eb-be52-4d66-a8a8-05507a0bf666,S-019,Eduardo Cunha,B-3B54F5DF,penthouse,Água Funda,São Paulo,Sp,-23.615394,-46.614798,247.2,5,2,0,2023,True,1384.03,3874721.97,2024-04-07,Prefers ground floor due to mobility issues.
+de567c27-7380-4454-8599-14f0ef7e6437,S-007,Diego Alves,,penthouse,Vila Madalena,São Paulo,São Paulo,-23.56276,-46.688535,129.6,5,3,1,1998,False,1464.93,4482563.44,,
+cd9061c8-1b0c-4b60-b68b-7f3ef8f5a5b5,S-018,Renata Freitas,B-C6158C16,penthouse,Casa Verde,São Paulo,SP,-23.510916,-46.649557,207.7,5,2,1,1992,True,1339.56,1914064.99,2024-06-14,"Very interested, likely to make an offer."
+7eab25ad-2b39-4983-8ef3-f49fa6621938,S-015,Thiago Barbosa,,apartment,Mandaqui,São Paulo,São Paulo,-23.492849,-46.644895,50.3,3,4,3,1980,False,2442.64,468892.15,,
+c95011c3-daf0-4cfb-8961-a906fe086609,S-019,Eduardo Cunha,B-F7F4B545,commercial,Campo Belo,São Paulo,São Paulo,-23.619335,-46.666984,386.7,0,1,0,1987,True,1207.77,6456082.86,2024-03-18,Asked about pet policy in the building.
+ef8de199-fe97-48f5-8f43-6ab8452e7cc6,S-014,Vanessa Teixeira,B-1FCA2DBE,studio,Ipiranga,São Paulo,São Paulo,-23.597141,-46.604745,20.4,0,1,1,2019,True,1706.42,200387.76,2025-02-10,Prefers ground floor due to mobility issues.
+4103491a-4ac1-4f22-b8a5-7ef7c653d841,S-016,Aline Gomes,B-E8A630D8,commercial,Penha,São Paulo,S.Paulo,-23.532679,-46.543405,122.3,,1,1,1987,True,1882.92,1576975.82,2024-04-21,Prefers newly renovated units only.
+499f6571-f3db-4c75-9d45-13620c1841fb,S-002,Ana Paula Lima,,commercial,Brooklin,São Paulo,sp,-23.61922,-46.698015,97.9,0,1,3,1978,True,476.9,703703.7,,
+30e1ab24-b6c4-4b77-9914-efb3741f2bcd,S-011,Bruno Oliveira,B-5E67A989,studio,Cidade Dutra,São Paulo,Sp,-23.697852,-46.65824,51.9,0,1,1,2009,False,365.0,175250.09,2025-03-25,Needs parking for two cars.
+d9fc0785-2107-4120-8a0e-e8801b32483a,S-018,Renata Freitas,B-8873FF3F,penthouse,Alto de Pinheiros,São Paulo,Sao Paulo,-23.536915,-46.722032,128.6,5,3,0,2003,False,1283.71,3551031.3,2023-06-28,Looking for a property near public transport.
+fb039f93-9579-4327-b09f-a3623684de38,S-020,Isabela Moreira,,studio,Moema,São Paulo,sp,-23.603704,-46.664001,41.1,0,1,1,2003,False,955.41,547954.42,,
+9975ab65-ce1b-4a71-b5a9-ded9819ef4b6,S-005,Marcelo Ferreira,,studio,Cursino,São Paulo,Sao Paulo,-23.609082,-46.615098,24.7,0,1,3,2001,True,1968.57,254318.99,,
+353ed68a-70f0-486e-8008-56d4616540a3,S-012,Larissa Santos,,penthouse,Consolação,São Paulo,São Paulo,-23.547508,-46.661735,0,4,2,0,1980,True,2433.44,5423642.9,,
+68325ea3-6b8d-4c3f-88e1-f0aa4f90b686,S-015,Thiago Barbosa,,studio,Paraíso,São Paulo,Sao Paulo,-23.577072,-46.654373,40.1,-2,1,1,2000,True,1888.79,748906.59,,
+efa61198-2bd7-4cb8-9f5d-0a976e5fde9d,S-002,Ana Paula Lima,B-B70DF4BD,studio,Itaim Bibi,São Paulo,S.Paulo,-23.584113,-46.68138,48.1,0,1,1,1978,True,1090.26,555069.45,2025-12-25,Requested details on condo fees.
+cad52c77-6411-4c59-b7e4-e6fc337036dd,S-012,Larissa Santos,B-51B1F2E3,penthouse,Brás,São Paulo,Sao Paulo,-23.542023,-46.610975,183.5,3,3,0,1991,True,2375.32,2811136.8,2025-10-25,Prefers ground floor due to mobility issues.
+f3bf35ac-59a3-4652-bd6b-aa59e1792ec0,S-005,Marcelo Ferreira,B-FB645965,penthouse,Barra Funda,São Paulo,SP,-23.519579,-46.661876,181.8,3,4,1,1987,False,1283.95,2248296.52,2026-06-02,"Interested in the view, wants to negotiate price."
+2e3eb01d-caed-4bd0-8a47-0b37f0392798,S-019,Eduardo Cunha,B-6AE25629,apartment,Vila Leopoldina,São Paulo,SP,-23.527793,-46.738015,161.5,4,3,2,2004,True,2281.58,1286536.33,2023-07-28,Concerned about noise from nearby avenue.
+7104ef8f-a620-417b-b349-08ece585a8de,S-016,Aline Gomes,B-8872424A,house,Higienópolis,São Paulo,S.Paulo,-23.538024,-46.655172,126.3,4,1,1,2018,True,0.0,1574434.9,2025-03-04,Prefers ground floor due to mobility issues.
+3b851439-552a-4fa0-bc4a-aa2f98f8c69f,S-002,Ana Paula Lima,B-DE3BCD91,apartment,Pinheiros,São Paulo,Sp,-23.567321,-46.699089,46.1,3,4,2,2009,True,1849.26,806356.98,2024-09-04,Prefers newly renovated units only.
+99b0d289-375a-4811-a559-fa8ca9f76e21,S-012,Larissa Santos,B-DBA7DF4B,house,Brás,São Paulo,sp,-23.545356,-46.624948,312.4,4,1,2,1996,True,0.0,3534577.43,2025-10-06,"Very interested, likely to make an offer."
+3296909e-709c-41e8-8f20-0d5ab9fb1f33,S-020,Isabela Moreira,B-21E9B5EB,studio,Vila Olímpia,São Paulo,S.Paulo,-23.598301,-46.681609,26.3,-1,1,0,1980,True,2201.88,523956.61,2024-06-07,Looking for a property near public transport.
+082b2168-9933-4dac-a9a4-349a78447ab3,S-018,Renata Freitas,B-98E2645D,penthouse,Bela Vista,São Paulo,Sp,-23.556884,-46.651534,159.5,5,2,2,2003,False,1786.83,4787015.6,2025-01-03,Concerned about noise from nearby avenue.
+7f7de920-972e-4f04-83b3-c0f332990edc,S-020,Isabela Moreira,B-83C3616D,studio,Barra Funda,São Paulo,Sao Paulo,-23.531831,-46.658909,30.3,0,1,2,2023,False,473.3,199558.4,2024-09-06,Concerned about noise from nearby avenue.
+cff3e4a3-decd-4500-8b00-91892b8830ee,S-006,Juliana Martins,B-4FBDFBC8,apartment,Vila Guilherme,São Paulo,SP,-23.502481,-46.597564,107.7,1,2,2,2018,True,2477.44,1088934.08,2023-01-12,Wants to schedule a second visit with spouse.
+fbd67ea6-eddc-48c5-bdcb-33916c5093e9,S-015,Thiago Barbosa,B-62D2237A,commercial,Ipiranga,São Paulo,Sao Paulo,-23.597422,-46.601389,300.7,0,1,1,2017,False,1364.22,2999688.73,2024-04-09,Wants to schedule a second visit with spouse.
+c842b19f-fbe1-4239-9627-36162bceb163,S-002,Ana Paula Lima,B-7543CB85,commercial,Vila Sônia,São Paulo,SP,-23.598547,-46.733542,301.9,0,1,0,1998,True,1189.82,1620868.08,2023-03-02,Wants to schedule a second visit with spouse.
+ae11424b-a9a8-4a42-a7fe-0c5dbf8ab093,S-001,Carlos Mendes,,studio,Barra Funda,São Paulo,SP,-23.529223,-46.664578,42.8,0,1,2,1976,False,424.91,311213.67,,
+01027089-f8ac-4fdf-ad03-1b0449af69e7,S-002,Ana Paula Lima,B-A2C065F4,house,Santo André,São Paulo,São Paulo,-23.67119,-46.530627,323.6,4,2,3,1994,True,0.0,1842782.66,2026-03-25,Concerned about noise from nearby avenue.
+78117cff-5b56-48b7-b20c-5a5a02ff2f61,S-014,Vanessa Teixeira,B-0A00BF6B,penthouse,Bom Retiro,São Paulo,SP,-23.527739,-46.63537,124.6,99,2,2,1986,False,2230.37,1084740.72,2024-09-16,Looking for a property near public transport.
+d17a11b5-4679-4ab8-b371-b1fedd29e73c,S-005,Marcelo Ferreira,,studio,Cambuci,São Paulo,S.Paulo,-23.577625,-46.615508,46.9,0,1,2,1983,True,468.17,456377.08,,
+2e8a786b-092d-4e2c-b500-2ed9ad7b471a,S-015,Thiago Barbosa,B-13431CBD,penthouse,Vila Madalena,São Paulo,Sao Paulo,-23.551915,-46.686887,302.8,5,4,1,2016,True,1508.13,8146950.06,2026-01-23,Wants to schedule a second visit with spouse.
+52992e2f-e0d7-4b07-b3b0-5bbf7206a9c2,S-013,Gustavo Pereira,B-7926C7EC,apartment,Sapopemba,São Paulo,sp,-23.609905,-46.513275,104.7,4,4,1,2010,True,998.03,399860.31,2026-06-12,"Interested in the view, wants to negotiate price."
+2793aba0-1576-4f48-9b4f-09a4429e420b,S-010,Camila Rodrigues,B-E8CAE1D7,studio,Vila Guilherme,São Paulo,São Paulo,-23.507999,-46.605347,35.1,0,1,1,2015,False,1875.46,260912.67,2025-08-26,Looking for a property near public transport.
+42a9e3d1-8458-406b-8694-434caed86d56,S-012,Larissa Santos,B-09EAA7B5,apartment,Tatuapé,São Paulo,sp,-23.54659,-46.576156,98.1,3,4,1,2013,False,1696.12,791704.23,2025-05-19,Wants to schedule a second visit with spouse.
+55529334-acbf-4970-afc1-6edb50037566,S-016,Aline Gomes,,house,Sacomã,São Paulo,S.Paulo,-23.604841,-46.589916,240.9,5,3,1,2009,True,0.0,1382556.51,,
+00bba4e9-e1e6-44d5-8441-1ca94325dd64,S-019,Eduardo Cunha,B-BED36F2F,apartment,Brás,São Paulo,SP,-23.539979,-46.613433,176.9,3,3,1,1993,True,1802.2,1574164.71,2025-01-15,Wants to schedule a second visit with spouse.
+c46e748d-fdaa-4bdc-b9de-e446be6e1600,S-020,Isabela Moreira,B-866B85A4,apartment,Jabaquara,São Paulo,SP,-23.640742,-46.634295,182.9,3,1,0,2006,True,2115.73,2222898.33,2025-10-20,Wants to schedule a second visit with spouse.
+3ac0e0c4-e20e-485d-b1bb-fbc40b2760a0,S-020,Isabela Moreira,,studio,Morumbi,São Paulo,SP,-23.612635,-46.726541,50.5,0,1,2,1989,False,2010.6,636790.11,,
+98bfc90c-fd78-4b7e-bc69-d020dc375d52,S-015,Thiago Barbosa,B-8F70BA4B,studio,Vila Andrade,São Paulo,sp,-23.639991,-46.729852,54.5,0,1,3,1993,False,880.04,217674.2,2024-01-24,Wants to schedule a second visit with spouse.
+ede094bd-5c76-4af1-b736-4b3a45400648,S-018,Renata Freitas,B-3CD2EB75,apartment,Pinheiros,São Paulo,São Paulo,-23.559303,-46.69566,186.8,3,3,0,1977,False,1563.6,2892745.69,2024-09-09,Needs parking for two cars.
+4b11aab7-2782-4cfe-a6ce-f6d412ef686b,S-008,Patrícia Nunes,B-2F95ACA8,house,Vila Madalena,São Paulo,sp,-23.549649,-46.694948,202.0,3,1,0,1975,False,0.0,3624277.19,2026-01-04,Looking for a property near public transport.
+d2324037-031c-401e-ab89-0bacfd951ce5,S-011,Bruno Oliveira,,studio,Moema,São Paulo,Sp,-23.604982,-46.672449,24.9,0,1,3,1977,False,682.22,340086.1,,
+2334025b-0eb3-4802-ab54-0e4320b65bd5,S-012,Larissa Santos,B-7CEDAF36,penthouse,Vila Leopoldina,São Paulo,S.Paulo,-23.525562,-46.730723,235.9,4,3,3,1997,False,1839.58,-500,2023-12-27,Wants to schedule a second visit with spouse.
+ab7f4a31-d298-4e30-a7d1-936aff01982f,S-011,Bruno Oliveira,,commercial,Itaim Bibi,São Paulo,Sp,-23.585384,-46.673446,321.8,0,1,1,2000,False,2074.08,-1000,,
+8d68c6b0-fca0-4112-8f6e-bfe9daaad68a,S-016,Aline Gomes,B-CDDB4D6D,apartment,Casa Verde,São Paulo,sp,-23.507958,-46.654402,49.9,4,1,0,1981,True,1402.88,599037.12,2024-01-14,Prefers newly renovated units only.
+b6cfc995-59fc-4958-8ea3-f9680f0603db,S-010,Camila Rodrigues,,apartment,Jabaquara,São Paulo,S.Paulo,-23.64572,-46.644514,89.5,99,2,3,1992,True,1920.14,822300.18,,
+284bd540-e295-46f0-a7b1-b2c8b18d4ee9,S-001,Carlos Mendes,B-8D35EA0E,house,Consolação,São Paulo,Sao Paulo,-23.558072,-46.656428,249.3,5,1,0,2015,False,0.0,4339157.6,2026-02-13,Requested details on condo fees.
+58c7a3d0-b8c2-4fa5-8335-f4459506aada,S-008,Patrícia Nunes,B-01DC865E,penthouse,Penha,São Paulo,S.Paulo,-23.529078,-46.550635,160.9,5,3,2,2017,True,789.77,1563033.11,2023-06-07,Prefers ground floor due to mobility issues.
+47046071-b829-4c15-aec3-cabd6b81b142,S-006,Juliana Martins,,penthouse,Capão Redondo,São Paulo,São Paulo,-23.667256,-46.772775,144.8,5,4,2,2002,False,875.49,1100938.29,,
+5abd2a0f-0c0f-4282-8403-49560acd1a55,S-007,Diego Alves,,commercial,Sacomã,São Paulo,sp,-23.602076,-46.591476,200.6,0,1,3,1978,False,496.51,780978.59,,
+fdabb0c6-6ee0-4359-9538-347c99de2dd6,S-015,Thiago Barbosa,B-37FC418B,penthouse,Mandaqui,São Paulo,S.Paulo,-23.486196,-46.645032,259.8,3,2,1,2007,True,1152.97,2982841.91,2023-01-18,Prefers ground floor due to mobility issues.
+592ff3ea-b84e-4ae9-818d-32dfddc41d44,S-006,Juliana Martins,B-05EFB104,commercial,Tatuapé,São Paulo,Sp,-23.546436,-46.573127,265.2,0,1,0,1979,False,1669.18,2204698.41,2026-07-05,Requested details on condo fees.
+8121a970-659a-4dc8-acc3-72d512e0f1c3,S-007,Diego Alves,B-77EC02DF,house,Cursino,São Paulo,SP,-23.612376,-46.613024,159.3,4,2,3,2004,False,0.0,1009608.68,2024-05-02,Wants to schedule a second visit with spouse.
+57bbed99-d237-4f17-a1cd-d3163fd29eb3,S-001,Carlos Mendes,B-212423D3,apartment,Sapopemba,São Paulo,Sp,-23.60062,-46.51666,144.5,4,2,0,2004,True,946.19,658189.47,2026-10-02,Requested details on condo fees.
+d65ccf94-5470-4575-9e4f-49b54add2c24,S-009,Rafael Cardoso,,house,Mooca,São Paulo,S.Paulo,-23.556961,-46.606066,194.8,2,1,2,2007,False,0.0,1882466.77,,
+ae135b80-e47c-4373-b6e4-8078d95cd6f6,S-002,Ana Paula Lima,B-20F01F29,commercial,Lapa,São Paulo,SP,-23.517958,-46.705843,120.1,0,1,1,2014,True,1100.12,722362.88,2024-06-04,Concerned about noise from nearby avenue.
+3ef058a3-d0cc-4b81-9d3c-de77596dcc24,S-014,Vanessa Teixeira,,house,Paraíso,São Paulo,SP,-23.574564,-46.648157,97.2,4,3,3,1977,False,0.0,1405007.95,,
+7d1d5dc0-ab2e-48f9-8876-2122e14de2eb,S-012,Larissa Santos,,studio,Cursino,São Paulo,Sao Paulo,-23.611933,-46.622681,24.5,0,1,1,2012,False,864.8,191650.0,,
+72be049b-4beb-4af8-82f1-9b149221788c,S-013,Gustavo Pereira,,apartment,Capão Redondo,São Paulo,Sp,-23.666191,-46.77841,81.4,4,1,1,1993,False,1261.45,389121.13,,
+8360d951-01c2-4a0d-92e9-474a3220ccc4,S-012,Larissa Santos,B-FF140F7A,studio,Itaim Bibi,São Paulo,Sp,-23.585711,-46.681555,25.0,0,1,1,2003,False,2028.62,360837.38,2026-06-21,Prefers ground floor due to mobility issues.
+9c3edc35-c487-4240-beed-e281a0188393,S-013,Gustavo Pereira,B-E7B36798,house,São Miguel,São Paulo,sp,-23.501887,-46.439631,188.2,5,4,0,1986,True,0.0,682076.51,2025-09-08,Concerned about noise from nearby avenue.
+038a47c9-e995-4570-b48b-cc837e0f23ec,S-015,Thiago Barbosa,,house,Cidade Dutra,São Paulo,Sao Paulo,-23.708515,-46.666665,316.5,2,1,1,2024,True,0.0,1319601.07,,
+dfa0908c-6e41-4508-a3ab-7ea72fbfffa5,S-001,Carlos Mendes,B-F621B173,house,Liberdade,São Paulo,S.Paulo,-23.554787,-46.636199,259.7,4,3,1,1986,False,0.0,2615819.11,2023-11-12,"Interested in the view, wants to negotiate price."
+7bbf3045-aca8-4de2-bfc8-1203ebd0917b,S-018,Renata Freitas,B-FEAA54F6,house,Vila Leopoldina,São Paulo,São Paulo,-23.520147,-46.731317,261.5,3,2,0,2005,False,0.0,3082166.04,2023-05-23,Concerned about noise from nearby avenue.
+f9729628-3c52-4f77-a5a8-5648ff12a5e1,S-013,Gustavo Pereira,B-578EC720,apartment,Bom Retiro,São Paulo,sp,-23.527394,-46.629275,189.0,3,3,0,1982,False,507.88,2331266.43,2023-03-24,Requested details on condo fees.
+f20c2465-0db1-4d52-9690-6ec68562afa0,S-020,Isabela Moreira,,house,Brooklin,São Paulo,Sp,-23.613359,-46.687584,-5,4,4,0,2022,False,0.0,1198356.17,,
+ed407812-a2f1-493e-92b3-21fdc780901d,S-018,Renata Freitas,B-102E5575,penthouse,Vila Andrade,São Paulo,Sp,-23.637489,-46.722945,336.3,3,2,1,1977,False,467.3,1642790.09,2023-05-01,Concerned about noise from nearby avenue.
+683e8b43-4afe-4074-8c3c-f2b9a0d230c5,S-007,Diego Alves,B-AA056855,penthouse,Santo André,São Paulo,SP,-23.665241,-46.530907,269.1,4,2,0,2022,False,1692.06,1107545.28,2026-03-22,Requested details on condo fees.
+a51e7a1a-7d86-43ae-a250-b9763d76bb42,S-004,Fernanda Costa,B-922B59AE,penthouse,São Miguel,São Paulo,Sp,-23.499444,-46.441549,290.8,5,2,0,2006,False,1881.71,2177866.31,2025-03-26,Concerned about noise from nearby avenue.
+522d820c-9a72-45cf-9d52-44a74b035a90,S-003,Roberto Souza,B-4F6163BE,commercial,Aclimação,São Paulo,Sp,-23.56482,-46.630043,27.7,0,1,1,1982,True,1148.55,,2024-09-22,"Interested in the view, wants to negotiate price."
+4e44a53e-5b6d-4a33-ba0f-d5ac825f4edb,S-006,Juliana Martins,B-3819C504,studio,Consolação,São Paulo,S.Paulo,-23.543773,-46.65467,53.6,0,1,2,1996,False,1206.98,877794.33,2024-10-16,Asked about pet policy in the building.
+2706dac2-ae02-4575-bfcd-a77e7b79f680,S-014,Vanessa Teixeira,B-3A0C0CF4,studio,Higienópolis,São Paulo,Sp,-23.545735,-46.657326,41.3,0,1,3,1990,False,488.68,636634.64,2024-04-20,Concerned about noise from nearby avenue.
+bbcd2c81-6c4c-4f90-a964-e91688152363,S-002,Ana Paula Lima,B-BDBA3347,commercial,Mooca,São Paulo,sp,-23.551249,-46.604096,227.3,0,1,2,2022,False,1308.59,2905544.49,2025-01-28,Prefers ground floor due to mobility issues.
+cf7500bd-0eba-43cc-95eb-19178ca8bf59,S-011,Bruno Oliveira,B-1B68CD37,apartment,Cambuci,São Paulo,sp,-23.577632,-46.622032,144.9,3,1,3,2009,False,1393.23,1669969.44,2026-11-04,Prefers ground floor due to mobility issues.
+6becf14c-5f82-45e8-8541-0bb2734fa988,S-011,Bruno Oliveira,B-8D02F889,apartment,Butantã,São Paulo,Sao Paulo,-23.565486,-46.737758,108.6,3,4,1,1999,True,1247.11,746511.6,2023-04-24,Needs parking for two cars.
+96caacc3-7c91-45d0-b67a-08e2ae19d8d5,S-001,Carlos Mendes,B-EEE84475,house,Cidade Ademar,São Paulo,Sp,-23.669357,-46.667744,267.6,3,1,0,2005,True,0.0,1312586.06,2025-08-19,Needs parking for two cars.
+c2586f42-5f15-4e89-9884-13b6221b6674,S-020,Isabela Moreira,B-BD97AAFA,studio,Butantã,São Paulo,São Paulo,-23.575823,-46.735629,45.4,0,1,2,2017,False,617.16,291168.28,2026-12-09,Asked about pet policy in the building.
+a797f764-dbe2-46a8-8c53-347acd8004d4,S-017,Felipe Nascimento,B-7235C667,studio,Bela Vista,São Paulo,S.Paulo,-23.556791,-46.646752,49.2,0,1,1,1996,True,322.38,919942.88,2023-09-09,Prefers ground floor due to mobility issues.
+e8645e87-00bc-4240-a576-473d70e55222,S-018,Renata Freitas,B-07F15365,house,Casa Verde,São Paulo,Sp,-23.50667,-46.654777,332.8,2,1,0,2017,True,0.0,3427243.56,2026-09-10,"Interested in the view, wants to negotiate price."
+c8f2918c-5c18-4f54-862c-8f04d20b02c0,S-004,Fernanda Costa,B-64090B43,apartment,Liberdade,São Paulo,SP,-23.558024,-46.631328,51.0,1,1,0,1977,False,323.95,492079.23,2026-10-18,Prefers ground floor due to mobility issues.
+9a77b14c-d00d-4382-becc-f44ed6448ae6,S-011,Bruno Oliveira,B-F3082DEB,penthouse,Perdizes,São Paulo,Sao Paulo,-23.539147,-46.663939,260.8,5,3,2,1982,True,1174.07,4592555.01,2023-03-04,Concerned about noise from nearby avenue.
+97d5cdda-2082-4768-8260-d378993cb0ed,S-013,Gustavo Pereira,B-D62DD6DE,penthouse,Jardins,São Paulo,Sp,-23.578331,-46.649445,220.9,3,2,0,1979,False,659.74,4308288.38,2024-11-05,Wants to schedule a second visit with spouse.
+9bb4bf4d-646a-4cce-9cd3-9639623ee5c4,S-008,Patrícia Nunes,B-5194185B,penthouse,Bom Retiro,São Paulo,sp,-23.527667,-46.644886,193.6,5,2,3,1984,False,1541.13,2691169.54,2026-01-17,Wants to schedule a second visit with spouse.
+0d741984-69ed-45ad-8d27-ff24291d57e7,S-011,Bruno Oliveira,B-D8A55418,commercial,Tucuruvi,São Paulo,São Paulo,-23.48273,-46.599181,198.9,0,1,0,1990,True,562.55,1587808.99,2024-08-03,Prefers ground floor due to mobility issues.
+897e63af-c07c-48ea-9b76-47c395efce3f,S-018,Renata Freitas,B-6BC2B093,apartment,Consolação,São Paulo,Sao Paulo,-23.544334,-46.660041,57.9,1,2,3,1981,False,1322.17,716599.32,2026-04-23,"Interested in the view, wants to negotiate price."
+5a8d1f50-e577-4115-be3a-d244f2f0b71e,S-005,Marcelo Ferreira,B-CE2D1463,apartment,Vila Madalena,São Paulo,S.Paulo,-23.556516,-46.698557,56.8,3,4,0,1999,False,1665.27,1422238.18,2024-11-21,Prefers ground floor due to mobility issues.
+2c059646-5be1-4e2e-b3cc-24f44300c3d6,S-019,Eduardo Cunha,,apartment,São Miguel,São Paulo,Sao Paulo,-23.493656,-46.443042,124.2,4,1,3,1988,False,1770.52,375318.61,,
+adfdc3e7-f7dc-47bd-a1b1-b855b156392c,S-020,Isabela Moreira,B-98E6FB6F,apartment,Vila Prudente,São Paulo,sp,-23.580623,-46.566014,79.6,3,1,3,1998,False,1884.7,298243.2,2026-12-05,Asked about pet policy in the building.
+0058688f-004f-4f30-8d00-f057d6640a7b,S-013,Gustavo Pereira,,studio,Santo André,São Paulo,Sp,-23.658306,-46.53323,41.9,0,1,2,2017,True,1031.77,149685.62,,
+3cb6c3ec-6262-4e0c-a75c-a759ae5cfdbe,S-006,Juliana Martins,,penthouse,Aclimação,São Paulo,São Paulo,-23.57238,-46.62869,330.0,4,4,0,1996,True,1795.12,4928808.69,,
+ea937f32-b782-42b0-a1f3-27654d84e251,S-014,Vanessa Teixeira,,studio,Vila Mariana,São Paulo,sp,-23.581451,-46.632988,33.7,0,1,2,1987,False,1336.4,526061.84,,
+782d47ba-3c2c-4231-ad19-b8552d6e59d0,S-016,Aline Gomes,,apartment,Brooklin,São Paulo,Sao Paulo,-23.619206,-46.694339,46.6,2,1,0,1985,False,2416.65,420258.95,,
+bd95e956-d540-4bc6-8eb5-6dc2a4ee126d,S-015,Thiago Barbosa,B-9686CA5D,studio,Água Funda,São Paulo,SP,-23.625844,-46.608588,50.1,0,1,0,2017,True,1568.89,487740.15,2023-04-12,Asked about pet policy in the building.
+2a728bd6-463a-4335-a5a6-97cfec49a947,S-003,Roberto Souza,B-B784261A,penthouse,Vila Leopoldina,São Paulo,Sp,-23.518198,-46.73478,211.7,5,2,3,1978,False,502.65,2810337.42,2024-07-09,Looking for a property near public transport.
+4e3ddf32-1ecc-4b8d-af6e-25da105b84d3,S-006,Juliana Martins,B-2433C74A,penthouse,Paraíso,São Paulo,sp,-23.582089,-46.651501,236.8,3,4,1,2000,True,1246.09,5401010.94,2023-08-05,Concerned about noise from nearby avenue.
+d2a8779e-8078-4762-9336-691bd73d68bb,S-001,Carlos Mendes,,penthouse,Brás,São Paulo,Sao Paulo,-23.549746,-46.614738,212.6,3,3,2,2007,True,1694.19,1896362.83,,
+ef343cd8-475b-4077-b5d6-1cd508ce3d66,S-010,Camila Rodrigues,B-DEE4D335,house,Cursino,São Paulo,São Paulo,-23.609579,-46.625398,0,5,4,3,1996,False,0.0,1119002.04,2026-01-19,"Interested in the view, wants to negotiate price."
+841a03ee-3033-4992-9b73-19270af9b977,S-002,Ana Paula Lima,B-03A7EDF5,commercial,Penha,São Paulo,Sao Paulo,-23.533627,-46.546061,244.5,0,1,3,2024,True,1551.15,2375808.5,2026-10-17,Needs parking for two cars.
+77e2c936-d17d-41ca-8292-c2d1708ff6e4,S-011,Bruno Oliveira,,studio,Vila Madalena,São Paulo,São Paulo,-23.551631,-46.684755,45.8,0,1,1,1998,True,881.9,1092491.42,,
+966c3f37-740d-4b24-b4d8-0079715d1481,S-015,Thiago Barbosa,,penthouse,Casa Verde,São Paulo,Sp,-23.508637,-46.651769,315.6,4,4,0,1987,False,2153.07,2823714.78,,
+5b2f9a51-6553-46f9-9ea0-78411512c0eb,S-007,Diego Alves,B-1AA5A086,penthouse,São Miguel,São Paulo,Sao Paulo,-23.503162,-46.438241,258.3,3,4,1,1994,False,1015.36,1503509.14,2023-10-26,Prefers newly renovated units only.
+8d117da4-4a8b-4a7e-b6de-5c782b391718,S-001,Carlos Mendes,B-75E7B3C0,penthouse,Casa Verde,São Paulo,Sp,-23.507379,-46.656453,231.9,5,3,2,2019,False,759.73,3219903.71,2025-09-28,Asked about pet policy in the building.
+d76aaa4a-e627-4412-b1d4-35ce106206d4,S-017,Felipe Nascimento,,studio,República,São Paulo,SP,-23.540618,-46.643034,49.5,0,1,0,1993,False,1019.7,475553.44,,
+5915c1a8-dc27-4949-aa80-a9586d91ba15,S-003,Roberto Souza,B-8754B28A,studio,Vila Olímpia,São Paulo,sp,-23.592419,-46.678752,40.7,0,1,1,2020,False,383.53,503300.32,2024-02-12,Needs parking for two cars.
+816a000b-18c8-464d-88bb-7698ef4489fa,S-020,Isabela Moreira,B-0BA3B958,house,Consolação,São Paulo,SP,-23.554546,-46.658889,303.9,3,3,3,1994,True,0.0,6629350.59,2024-10-28,Prefers ground floor due to mobility issues.
+dbb312f7-6916-4060-97bf-3946715f140c,S-010,Camila Rodrigues,B-B345E07A,penthouse,Vila Maria,São Paulo,Sp,-23.514281,-46.592669,173.6,4,2,0,2002,True,2395.84,,2024-06-26,Asked about pet policy in the building.
+1807d69d-8c5e-4792-b44a-cc7c650ebb8b,S-002,Ana Paula Lima,B-CE80CE1A,penthouse,Capão Redondo,São Paulo,SP,-23.663341,-46.783147,185.5,3,3,1,2006,True,2212.31,1336236.99,2026-05-14,"Very interested, likely to make an offer."
+8940bf19-62e6-499a-8239-5f2e7f8bd7fd,S-002,Ana Paula Lima,B-06F58B29,penthouse,Saúde,São Paulo,Sp,-23.598597,-46.628063,241.5,3,4,3,1983,False,1285.9,2699971.18,2025-10-13,"Interested in the view, wants to negotiate price."
+b76278f9-91ab-4961-9f3e-9e875ae47130,S-016,Aline Gomes,B-9DB77D74,apartment,Pinheiros,São Paulo,Sp,-23.565258,-46.69925,78.9,1,2,2,2020,False,1258.58,1541628.3,2026-06-21,Needs parking for two cars.
+1a5cc78c-2aeb-414c-aaaa-f449bf43ec9b,S-006,Juliana Martins,B-594056A8,apartment,Liberdade,São Paulo,S.Paulo,-23.557685,-46.635039,173.3,2,3,2,2023,False,526.65,1584811.4,2026-11-22,Asked about pet policy in the building.
+361bac2a-d65f-4b81-822f-f754d0d5affb,S-013,Gustavo Pereira,,apartment,Barra Funda,São Paulo,Sao Paulo,-23.519574,-46.66339,110.8,2,2,2,1988,True,970.3,0,,
+d4f34c12-a4a7-4a03-a977-ef51c410a173,S-014,Vanessa Teixeira,B-562E8CB8,studio,Saúde,São Paulo,Sao Paulo,-23.601535,-46.637454,26.0,0,1,1,1994,True,1394.78,262154.12,2024-07-06,Prefers ground floor due to mobility issues.
+ece987e9-d492-4b21-96c9-94c3ab5b1b1e,S-005,Marcelo Ferreira,,house,Cidade Ademar,São Paulo,São Paulo,-23.670066,-46.665013,199.5,4,3,0,1994,False,0.0,851338.03,,
+f0abf879-1340-4068-983f-5146c1b961f1,S-004,Fernanda Costa,B-330059E5,penthouse,Santo André,São Paulo,S.Paulo,-23.657433,-46.53538,295.3,3,2,1,1988,True,2446.31,1955972.38,2026-05-05,Concerned about noise from nearby avenue.
+8f9a866a-ce03-4d9d-8e3f-e259cb080593,S-003,Roberto Souza,B-59F49C63,house,Itaim Bibi,São Paulo,sp,-23.585861,-46.677619,228.7,3,3,2,2016,False,0.0,3872981.24,2024-06-16,Wants to schedule a second visit with spouse.
+50cfde31-e075-4274-8cee-b7b242e8ce29,S-011,Bruno Oliveira,,apartment,Cidade Dutra,São Paulo,Sp,-23.705654,-46.66023,127.6,1,2,1,1987,True,424.29,684932.71,,
+d4c3ffce-5775-4e0c-af09-7e053783f282,S-001,Carlos Mendes,B-0C0BBF44,house,República,São Paulo,Sp,-23.549494,-46.641311,127.5,2,2,1,1999,True,0.0,1347466.03,2023-07-25,"Very interested, likely to make an offer."
+fa95d4c6-76b0-4d84-bed7-266fb99d7214,S-019,Eduardo Cunha,B-8975ABA7,house,Campo Belo,São Paulo,Sao Paulo,-23.614523,-46.661411,112.4,4,1,1,2021,False,0.0,1757404.99,2024-12-11,"Interested in the view, wants to negotiate price."
+608c01d2-2b37-4ffd-80ca-b35839f3ee31,S-013,Gustavo Pereira,B-D1D7ADEC,studio,Higienópolis,São Paulo,SP,-23.545431,-46.652817,47.4,0,1,2,1978,True,1464.12,1083822.49,2025-03-10,Asked about pet policy in the building.
+ca2e5e3f-c8d9-42cc-a78a-65145ecc5065,S-007,Diego Alves,,commercial,Campo Belo,São Paulo,S.Paulo,-23.628139,-46.658656,349.7,0,1,3,2019,False,1390.22,4831461.02,,
+1b683b9f-4c31-480c-a588-2de8db4b4df2,S-009,Rafael Cardoso,,studio,Aclimação,São Paulo,Sp,-23.561029,-46.626386,51.5,0,1,0,2013,True,1607.84,330716.6,,
+eacf036c-0cbd-452b-8688-c73ffb1af149,S-017,Felipe Nascimento,B-02814D98,penthouse,Sapopemba,São Paulo,São Paulo,-23.601937,-46.511957,265.7,5,3,0,1999,False,2067.63,1467689.87,2025-02-13,Wants to schedule a second visit with spouse.
+1dddfd41-15db-4aa2-a2df-6a4535a190e6,S-008,Patrícia Nunes,B-9A034945,studio,Vila Andrade,São Paulo,Sao Paulo,-23.646879,-46.716818,43.0,0,1,3,1997,True,417.83,225559.44,2024-01-18,"Very interested, likely to make an offer."
+9e39b449-3baa-4a9c-b05f-861d5e1d5d61,S-015,Thiago Barbosa,,house,São Miguel,São Paulo,SP,-23.488211,-46.445234,,4,1,3,1996,True,0.0,710968.22,,
+9a327a05-a373-4bcc-960a-d923a143a6c2,S-008,Patrícia Nunes,,commercial,Pirituba,São Paulo,Sp,-23.479955,-46.713948,387.8,0,1,3,2000,False,947.86,2793522.81,,
+21eb7b0a-4599-47ac-b33c-249103446dde,S-007,Diego Alves,,house,Pirituba,São Paulo,S.Paulo,-23.488295,-46.723213,327.7,4,1,2,1989,False,0.0,1719806.72,,
+37b02f34-ca34-412e-a9c4-4db34b2d0181,S-006,Juliana Martins,,penthouse,Aclimação,São Paulo,São Paulo,-23.574534,-46.62497,244.5,4,3,2,2023,False,876.71,2599098.13,,
+ef7791ab-b984-4338-ba26-d3707eb5ef3e,S-006,Juliana Martins,,apartment,Bom Retiro,São Paulo,Sao Paulo,-23.531725,-46.644478,125.3,99,1,0,1993,False,1218.29,1360564.93,,
+80b23979-3fad-49f5-a959-01fdd970c4f5,S-020,Isabela Moreira,B-A1B85DCD,house,Cidade Dutra,São Paulo,SP,-23.694945,-46.661259,161.5,5,1,0,2023,False,0.0,611026.17,2025-12-05,Looking for a property near public transport.
+21d8aff8-9cd4-45d0-be5b-00952e0ccd25,S-016,Aline Gomes,B-F928B40F,commercial,Consolação,São Paulo,sp,-23.557529,-46.663569,299.6,0,1,3,2017,False,887.04,5767138.95,2026-02-11,Wants to schedule a second visit with spouse.
+84be4ccf-fad0-4bc5-ad15-36c1795fe064,S-013,Gustavo Pereira,B-429DCDC3,apartment,Morumbi,São Paulo,S.Paulo,-23.626886,-46.718541,71.2,1,2,0,1999,True,2093.53,901604.74,2025-10-13,Concerned about noise from nearby avenue.
+0cb8ad13-7919-4b91-9aa4-7402e8788f92,S-020,Isabela Moreira,,penthouse,Pinheiros,São Paulo,S.Paulo,-23.566684,-46.689598,131.1,5,3,1,2003,False,2199.78,3160086.31,,
+a6b5fb12-90ff-49bd-9ca4-469f1116ea4a,S-011,Bruno Oliveira,,apartment,Higienópolis,São Paulo,Sp,-23.53922,-46.655512,118.3,4,4,3,1992,False,1191.04,1994934.04,,
+98df0171-d8dd-4ae3-8aaf-8ef29d2c1047,S-016,Aline Gomes,B-68B81BC1,apartment,Bom Retiro,São Paulo,sp,-23.530095,-46.639648,54.5,2,1,2,2023,False,875.9,709384.13,2023-05-04,Requested details on condo fees.
+15b4c367-a537-462d-861e-c666928bdc78,S-016,Aline Gomes,B-A2DC9707,house,República,São Paulo,SP,-23.541728,-46.648072,186.7,2,2,3,1995,True,0.0,1771744.09,2023-11-21,Prefers ground floor due to mobility issues.
+01ba2d6b-32b9-4a79-bd70-62828e158ecb,S-013,Gustavo Pereira,,house,Vila Leopoldina,São Paulo,Sp,-23.528094,-46.734912,103.9,3,1,0,2020,False,0.0,1327082.09,,
