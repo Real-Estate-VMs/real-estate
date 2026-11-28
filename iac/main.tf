@@ -76,8 +76,8 @@ resource "libvirt_domain" "vm" {
   count = length(local.vms)
 
   name   = local.vms[count.index]
-  # Liga as VMs junto com o host; sem isso o pipeline para depois de um reboot.
-  autostart = true
+  # Sem autostart: as VMs só ligam quando iniciadas manualmente (virsh start ou setup.sh).
+  autostart = false
   memory    = local.vm_config[local.vms[count.index]].memory
   vcpu   = local.vm_config[local.vms[count.index]].vcpu
 

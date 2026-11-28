@@ -76,8 +76,10 @@ EOF
     echo "Executando o notebook na VM (leva alguns minutos; o ML roda em ~1 min)..."
     ssh "${SSH_OPTS[@]}" "devops@$IP" '
       set -e
+      # Executa a partir do clone do ETL (~/repo): ele é só leitura e sempre atualizado.
+      # O ~/workspace (Jupyter) pode ter o notebook salvo com alterações locais, o que faz o
+      # "git pull" dele abortar e deixa uma versão antiga do notebook sendo executada.
       cd ~/repo && git pull --ff-only -q
-      cd ~/workspace && git pull --ff-only -q 2>/dev/null || echo "(workspace com alterações locais: usando a versão que está lá)"
       export DW_DSN=dbname=realestate REPO_LOCAL=$HOME/repo SPARK_DRIVER_MEMORY=1g
       ~/venv/bin/jupyter nbconvert --to html --execute --ExecutePreprocessor.timeout=1800 \
         --output /tmp/PI_BigData.html notebooks/PI_BigData.ipynb >/tmp/nbconvert.log 2>&1 || { tail -20 /tmp/nbconvert.log; exit 1; }
